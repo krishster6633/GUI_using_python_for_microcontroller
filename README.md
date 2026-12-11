@@ -1,5 +1,5 @@
 # Arduino Serial GUI Controller
-
+This helps to interact with the microcontroller without any expertise in C++ Programming language,via a very friendly simple GUI made using python.
 A Python-based Graphical User Interface (GUI) designed to communicate with and control Arduino microcontrollers over a Serial interface. This application allows users to send commands, send/receive data, and monitor hardware states in real time.
 
 ---
